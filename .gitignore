@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# matplotlib / uv
+.mpl/
+matplotlib-lock
+*.lock
+uv-*.lock
+
+# результаты расчётов (перегенерируются скриптами)
+gui_result.png
+
+# системное
+.DS_Store
+Thumbs.db
+desktop.ini
